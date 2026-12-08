@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/AshinSengupta17/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/AshinSengupta17/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/AshinSengupta17/Leetcode/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/AshinSengupta17/Leetcode/tree/master/0231-power-of-two) |
 ## Linked List
 |  |
 | ------- |
@@ -48,4 +49,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AshinSengupta17/Leetcode/tree/master/0002-add-two-numbers) |
+| [0231-power-of-two](https://github.com/AshinSengupta17/Leetcode/tree/master/0231-power-of-two) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/AshinSengupta17/Leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
