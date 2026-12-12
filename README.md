@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AshinSengupta17/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/AshinSengupta17/Leetcode/tree/master/0118-pascals-triangle) |
 ## Two Pointers
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/AshinSengupta17/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/AshinSengupta17/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/AshinSengupta17/Leetcode/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/AshinSengupta17/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/AshinSengupta17/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/AshinSengupta17/Leetcode/tree/master/0231-power-of-two) |
 ## Linked List
@@ -73,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AshinSengupta17/Leetcode/tree/master/0014-longest-common-prefix) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/AshinSengupta17/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
